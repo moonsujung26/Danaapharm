@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /adm/
+Disallow: /bbs/login.php
+Disallow: /bbs/register.php
+Disallow: /bbs/register_form.php
+Disallow: /bbs/password_lost.php
+Disallow: /bbs/memo.php
+Disallow: /bbs/scrap.php
+
+Sitemap: https://danaapharm.com/sitemap.xml
